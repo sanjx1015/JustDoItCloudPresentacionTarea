@@ -20,4 +20,5 @@ public class Task {
         INPROGRESS,
         DONE
     }
+
 }

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<body>
+    <!-- User info -->
+    <div th:fragment="userInfo" class="user-info">
+        <div class="user-avatar" th:text="${user.name != null} ? ${user.name.substring(0,1)} : 'U'">U</div>
+        <div class="user-info">
+            <div><strong th:text="${user.name}">Nombre Usuario</strong> <span style="color:#666">(<span th:text="${user.userName}">username</span>)</span></div>
+            <div>Email: <span th:text="${user.email}">email@example.com</span></div>
+            <div>Tipo:
+                <span th:if="${user.type.name()=='REGULAR'}">Usuario Regular</span>
+                <span th:if="${user.type.name()=='ADMIN'}">Usuario administrador</span>
+
+            </div>
+
+        </div>
+    </div>
+
+
+</body>
+</html>
